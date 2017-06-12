@@ -42,6 +42,7 @@ This image used for limiting area where is relatively lower than surroundings.
         y.map2Cvs(logX.map0);
         if(n>0){tF();}
        }(10));
+
 This example is derived from https://github.com/YujiSODE/fluidJS/issues/1
 
 ## 2. Screen shot of result with "[canvasFrm.html](https://gist.github.com/YujiSODE/2e45dc244220bb93d6b69ea247dbdc56)", ["txtCell.js", "imgMap.js"](https://github.com/YujiSODE/txtCell) and "[nXmGen.js](https://gist.github.com/YujiSODE/554f036160a296742760433545b99f41)"
@@ -83,4 +84,5 @@ Randomly preset simulated fluid flows from where is rich in red color to surroun
            y.map2Cvs(logX.map0);
            if(n>0){tF();}
        }(10));
+
 This example is derived from https://github.com/YujiSODE/fluidJS/issues/1
